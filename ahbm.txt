@@ -133,13 +133,13 @@ settings
 			{
 				A-36 Tactical Grenade Cooldown Time: 250%
 				A-36 Tactical Grenade Knockback Scalar: 150%
-				Ammunition Clip Size Scalar: 32%
+				Ammunition Clip Size Scalar: 250%
 				Healing Dealt: 10%
 				Healing Received: 25%
 				Health: 400%
 				Jump Vertical Speed: 250%
 				Passive Health Regeneration: On
-				Reconfigure Cooldown Time: 48%
+				Reconfigure Cooldown Time: 40%
 				Role Passives: Off
 				Ultimate Duration: 150%
 				Ultimate Generation Configuration: Artillery: 41%
@@ -238,7 +238,7 @@ settings
 			{
 				Ammunition Clip Size Scalar: 50%
 				Barrier Array Cooldown Time: 85%
-				Crystal Charge Cooldown Time: 114%
+				Crystal Charge Cooldown Time: 100%
 				Damage Dealt: 200%
 				Damage Received: 20%
 				Healing Dealt: 10%
@@ -302,7 +302,7 @@ settings
 			Emre
 			{
 				Ammunition Clip Size Scalar: 50%
-				Cyber Frag Cooldown Time: 88.88%
+				Cyber Frag Cooldown Time: 80%
 				Cyber Frag Knockback Scalar: 80%
 				Damage Dealt: 225%
 				Damage Received: 40%
@@ -336,7 +336,7 @@ settings
 			Genji
 			{
 				Ammunition Clip Size Scalar: 70%
-				Damage Dealt: 225%
+				Damage Dealt: 250%
 				Deflect Cooldown Time: 83%
 				Healing Received: 25%
 				Health: 240%
@@ -432,9 +432,9 @@ settings
 				Damage Received: 22%
 				Frenetic Flight Maximum Time: 75%
 				Frenetic Flight Recharge Rate: 35%
-				Healing Dealt: 500%
+				Healing Dealt: 400%
 				Healing Received: 10%
-				Health: 450%
+				Health: 400%
 				Lifeline: Off
 				Movement Speed: 125%
 				Passive Health Regeneration: On
@@ -447,13 +447,13 @@ settings
 			Junker Queen
 			{
 				Ammunition Clip Size Scalar: 25%
-				Carnage Cooldown Time: 14%
+				Carnage Cooldown Time: 10%
 				Commanding Shout Cooldown Time: 10%
 				Damage Dealt: 162%
 				Damage Received: 50%
 				Healing Dealt: 90%
 				Healing Received: 12%
-				Health: 141.1765%
+				Health: 160%
 				Jagged Blade Delay Before Automatic Recall: 160%
 				Jagged Blade Knockback Scalar: 120%
 				Jump Vertical Speed: 190%
@@ -510,7 +510,7 @@ settings
 				Ammunition Clip Size Scalar: 25%
 				Damage Dealt: 200%
 				Healing Received: 10%
-				Health: 240%
+				Health: 266.66625%
 				Jump Vertical Speed: 110%
 				Movement Gravity: 90%
 				Passive Health Regeneration: On
@@ -569,7 +569,7 @@ settings
 			Mauga
 			{
 				Cardiac Overdrive Cooldown Time: 132%
-				Damage Received: 43.1%
+				Damage Received: 40%
 				Healing Dealt: 50%
 				Health: 300%
 				Passive Health Regeneration: On
@@ -704,7 +704,7 @@ settings
 
 			Ramattra
 			{
-				Ammunition Clip Size Scalar: 28%
+				Ammunition Clip Size Scalar: 25%
 				Damage Received: 20%
 				Health: 250%
 				Infinite Ultimate Duration: On
@@ -725,7 +725,7 @@ settings
 				Damage Received: 48%
 				Healing Dealt: 416%
 				Healing Received: 21%
-				Health: 200%
+				Health: 218.18094%
 				Movement Speed: 90%
 				Passive Health Regeneration: On
 				Role Passives: Off
@@ -757,11 +757,11 @@ settings
 
 			Roadhog
 			{
-				Ammunition Clip Size Scalar: 25%
-				Chain Hook Cooldown Time: 33%
+				Ammunition Clip Size Scalar: 33%
+				Chain Hook Cooldown Time: 29%
 				Damage Dealt: 192.3077%
 				Damage Received: 40%
-				Healing Dealt: 300%
+				Healing Dealt: 400%
 				Healing Received: 10%
 				Health: 200%
 				Jump Vertical Speed: 250%
@@ -769,9 +769,8 @@ settings
 				Passive Health Regeneration: On
 				Projectile Speed: 105%
 				Role Passives: Off
-				Take A Breather Maximum Time: 33%
+				Take A Breather Maximum Time: 32%
 				Take A Breather Recharge Rate: 20%
-				Trash Compactor: Off
 				Ultimate Generation - Combat Whole Hog: 0%
 				Ultimate Generation - Passive Whole Hog: 0%
 				Ultimate Generation Whole Hog: 172%
@@ -784,7 +783,7 @@ settings
 				Damage Dealt: 131%
 				Damage Received: 36%
 				Evade Cooldown Time: 200%
-				Execution Cooldown Time: 40%
+				Execution Cooldown Time: 20%
 				Healing Received: 12%
 				Health: 200%
 				Joyride Cooldown Time: 66%
@@ -874,16 +873,15 @@ settings
 			Sombra
 			{
 				Ammunition Clip Size Scalar: 83%
-				Cyberspace: Off
-				Damage Dealt: 246.1523%
+				Damage Dealt: 200%
 				Healing Received: 10%
 				Health: 322.22157%
-				Hotfix Cooldown Time: 0%
 				Movement Speed: 150%
 				Passive Health Regeneration: On
 				Role Passives: On
-				Translocator Cooldown Time: 420%
-				Ultimate Generation EMP: 111%
+				Translocator Cooldown Time: 500%
+				Ultimate Generation EMP: 66%
+				Virus: Off
 			}
 
 			Symmetra
@@ -957,10 +955,10 @@ settings
 				Burrow Cooldown Time: 200%
 				Burrow Duration Scalar: 175%
 				Damage Dealt: 200%
-				Damage Received: 42%
+				Damage Received: 55%
 				Drill Dash Cooldown Time: 112%
 				Healing Received: 20%
-				Health: 100%
+				Health: 300%
 				Passive Health Regeneration: On
 				Role Passives: Off
 				Ultimate Duration: 200%
@@ -1253,7 +1251,7 @@ settings
 			{
 				Ammunition Clip Size Scalar: 30%
 				Barrier Array Cooldown Time: 57%
-				Crystal Charge Cooldown Time: 142%
+				Crystal Charge Cooldown Time: 125%
 				Damage Dealt: 60%
 				Healing Received: 40%
 				Health: 71.1108%
@@ -1307,7 +1305,7 @@ settings
 			Emre
 			{
 				Ammunition Clip Size Scalar: 75%
-				Cyber Frag Cooldown Time: 222.22%
+				Cyber Frag Cooldown Time: 200%
 				Cyber Frag Knockback Scalar: 100%
 				Damage Dealt: 50%
 				Healing Dealt: 500%
@@ -1347,7 +1345,7 @@ settings
 				Passive Health Regeneration: On
 				Projectile Speed: 100%
 				Role Passives: Off
-				Swift Strike Cooldown Time: 75%
+				Swift Strike Cooldown Time: 112%
 				Ultimate Duration: 67%
 				Ultimate Generation - Combat Dragonblade: 0%
 				Ultimate Generation - Passive Dragonblade: 400%
@@ -1423,11 +1421,11 @@ settings
 			Jetpack Cat
 			{
 				Ammunition Clip Size Scalar: 50%
-				Biotic Pawjectile Range: 125%
+				Biotic Pawjectile Range: 100%
 				Damage Dealt: 80%
 				Healing Dealt: 12.5%
 				Healing Received: 200%
-				Health: 100%
+				Health: 88.88889%
 				Lifeline Cooldown Time: 200%
 				Passive Health Regeneration: On
 				Purr Cooldown Time: 333%
@@ -1439,11 +1437,11 @@ settings
 			Junker Queen
 			{
 				Ammunition Clip Size Scalar: 50%
-				Carnage Cooldown Time: 71%
+				Carnage Cooldown Time: 66%
 				Commanding Shout Cooldown Time: 160%
 				Damage Dealt: 54%
 				Healing Received: 66%
-				Health: 100%
+				Health: 120%
 				Jagged Blade Gracie Cooldown Time: 266%
 				Jagged Blade Delay Before Automatic Recall: 50%
 				Jagged Blade Knockback Scalar: 120%
@@ -1488,7 +1486,7 @@ settings
 				Damage Dealt: 60%
 				Healing Dealt: 11%
 				Healing Received: 200%
-				Health: 80%
+				Health: 88.88889%
 				Passive Health Regeneration: On
 				Projectile Speed: 140%
 				Protection Suzu Cooldown Time: 250%
@@ -1667,7 +1665,7 @@ settings
 
 			Ramattra
 			{
-				Ammunition Clip Size Scalar: 32%
+				Ammunition Clip Size Scalar: 40%
 				Damage Dealt: 40%
 				Healing Received: 40%
 				Health: 86.6085%
@@ -1713,17 +1711,16 @@ settings
 
 			Roadhog
 			{
-				Ammunition Clip Size Scalar: 50%
-				Chain Hook Cooldown Time: 300%
-				Damage Dealt: 54%
-				Healing Dealt: 45%
+				Ammunition Clip Size Scalar: 66%
+				Chain Hook Cooldown Time: 257%
+				Damage Dealt: 50%
+				Healing Dealt: 60%
 				Healing Received: 66%
 				Health: 125%
 				Passive Health Regeneration: On
 				Role Passives: On
-				Take A Breather Maximum Time: 100%
+				Take A Breather Maximum Time: 83%
 				Take A Breather Recharge Rate: 42%
-				Trash Compactor: Off
 				Ultimate Generation - Passive Whole Hog: 6%
 				Ultimate Generation Whole Hog: 100%
 				Whole Hog Knockback Scalar: 40%
@@ -1811,19 +1808,18 @@ settings
 
 			Sombra
 			{
-				Cyberspace: Off
 				Damage Dealt: 45%
-				Healing Dealt: 10%
+				Hack: Off
 				Healing Received: 80%
 				Health: 66%
-				Hotfix: Off
 				Movement Speed: 115%
 				Passive Health Regeneration: On
 				Role Passives: On
-				Translocator Cooldown Time: 86.67%
-				Ultimate Generation - Combat EMP: 500%
-				Ultimate Generation - Passive EMP: 125%
-				Ultimate Generation EMP: 200%
+				Translocator Cooldown Time: 84%
+				Ultimate Generation - Combat EMP: 240%
+				Ultimate Generation - Passive EMP: 80%
+				Ultimate Generation EMP: 105%
+				Virus Cooldown Time: 500%
 			}
 
 			Symmetra
@@ -1934,7 +1930,7 @@ settings
 			Wrecking Ball
 			{
 				Adaptive Shield Cooldown Time: 213%
-				Ammunition Clip Size Scalar: 50%
+				Ammunition Clip Size Scalar: 40%
 				Damage Dealt: 60%
 				Grappling Claw Cooldown Time: 160%
 				Healing Received: 66%
@@ -2092,7 +2088,6 @@ variables
 		61: FireStrike
 		62: BurnStatus
 		63: BurnTimer
-		64: self_healing
 }
 
 subroutines
@@ -2730,7 +2725,7 @@ rule("CORE: (MSGS) NO MERCY MESSAGE")
 	}
 }
 
-rule("CORE: (MSGS) ALIVE MERCY MESSAGE")
+rule("CORE: (MSGS) ALIVE MERCY RES READY MESSAGE")
 {
 	event
 	{
@@ -2742,19 +2737,39 @@ rule("CORE: (MSGS) ALIVE MERCY MESSAGE")
 		Is Hero Being Played(Hero(Mercy), Team 2) == True;
 		Is Alive(Players On Hero(Hero(Mercy), Team 2)) == True;
 		Is Waiting For Players == False;
+		Total Time Elapsed > Global.Res_CD;
 	}
 
 	actions
 	{
 		Destroy HUD Text(Global.Mercy_State);
-		Skip If(Global.Res_CD == -1, 3);
-		Create HUD Text(All Players(All Teams), Custom String("{0} {1}", Round To Integer(Global.Res_CD, Up), Hero Icon String(Hero(
-			Mercy))), Null, Null, Top, -5, Color(White), Color(White), Color(Yellow), Visible To and String, Visible Always);
-		Global.Mercy_State = Last Text ID;
-		Abort;
 		Create HUD Text(All Players(All Teams), Custom String("{0} {1}", Ability Icon String(Hero(Mercy), Button(Ability 2)),
 			Hero Icon String(Hero(Mercy))), Null, Null, Top, -5, Color(Yellow), Color(White), Color(Yellow), Visible To and String,
 			Visible Always);
+		Global.Mercy_State = Last Text ID;
+	}
+}
+
+rule("CORE: (MSGS) ALIVE MERCY RES COOLDOWN MESSAGE")
+{
+	event
+	{
+		Ongoing - Global;
+	}
+
+	conditions
+	{
+		Is Hero Being Played(Hero(Mercy), Team 2) == True;
+		Is Alive(Players On Hero(Hero(Mercy), Team 2)) == True;
+		Is Waiting For Players == False;
+		Total Time Elapsed <= Global.Res_CD;
+	}
+
+	actions
+	{
+		Destroy HUD Text(Global.Mercy_State);
+		Create HUD Text(All Players(All Teams), Custom String("{0} {1}", Round To Integer(Global.Res_CD - Total Time Elapsed, Up), Hero Icon String(Hero(
+			Mercy))), Null, Null, Top, -5, Color(White), Color(White), Color(Yellow), Visible To and String, Visible Always);
 		Global.Mercy_State = Last Text ID;
 	}
 }
@@ -2787,31 +2802,6 @@ rule("CORE: (MSGS) DEAD MERCY MESSAGE")
 		Chase Global Variable At Rate(SK_RESPAWN, 0, 1, None);
 		Wait(7, Ignore Condition);
 		Stop Chasing Global Variable(SK_RESPAWN);
-	}
-}
-
-rule("CORE: (MSGS) RES UP MERCY MESSAGE")
-{
-	event
-	{
-		Ongoing - Global;
-	}
-
-	conditions
-	{
-		Is Hero Being Played(Hero(Mercy), Team 2) == True;
-		Is Waiting For Players == False;
-		Global.Res_CD == -1;
-	}
-
-	actions
-	{
-		Skip If(Is Dead(Players On Hero(Hero(Mercy), Team 2)), 8);
-		Destroy HUD Text(Global.Mercy_State);
-		Create HUD Text(All Players(All Teams), Custom String("{0} {1}", Ability Icon String(Hero(Mercy), Button(Ability 2)),
-			Hero Icon String(Hero(Mercy))), Null, Null, Top, -5, Color(Yellow), Color(White), Color(Orange), Visible To and String,
-			Visible Always);
-		Global.Mercy_State = Last Text ID;
 	}
 }
 
@@ -2989,7 +2979,7 @@ rule("CORE: (MSGS) BOSS ABILITIES ERASE")
 	{
 		Array Contains(Array(Hero(Reaper), Hero(Symmetra), Hero(Mercy), Hero(Soldier: 76), Hero(Tracer), Hero(Sombra), Hero(Moira), Hero(
 			Cassidy), Hero(Lúcio), Hero(Reinhardt), Hero(Kiriko), Hero(Ramattra), Hero(Genji), Hero(Junkrat), Hero(Brigitte), Hero(
-			Wrecking Ball), Hero(Hanzo), Hero(Ashe), Hero(Echo), Hero(D.Mon)), Hero Of(Event Player)) == False;
+			Wrecking Ball), Hero(Hanzo), Hero(Ashe), Hero(Echo), Hero(D.Mon)), Hero Of(First Of(All Players(Team 1)))) == False;
 		Has Spawned(Event Player) == True;
 	}
 
@@ -3266,16 +3256,15 @@ rule("CORE: (TEAM) MERCY: RES AURA ON .................... SHANALOTTE")
 	{
 		Is Waiting For Players == False;
 		Is Hero Being Played(Hero(Mercy), Team 2) == True;
-		Global.Res_CD == 0;
+		Total Time Elapsed >= Global.Res_CD;
 	}
 
 	actions
 	{
-		Stop Chasing Global Variable(Res_CD);
 		Destroy Effect(Event Player.M);
 		Create Effect(All Players(All Teams), Ring, Color(Yellow), Event Player, 0.500, Position and Radius);
 		Event Player.M = Last Created Entity;
-		Global.Res_CD = -1;
+		Event Player.S = False;
 		Set Healing Received(Event Player, 100);
 	}
 }
@@ -3299,95 +3288,13 @@ rule("CORE: (TEAM) MERCY: RES AURA OFF ..................SHANALOTTE")
 	actions
 	{
 		Destroy Effect(Event Player.M);
-		Global.Res_CD = 5;
+		Global.Res_CD = Total Time Elapsed + 5;
 		Event Player.S = False;
 		Set Healing Received(Event Player, 20);
-		Skip If(Is Alive(Players On Hero(Hero(Mercy), Team 2)) == False, 3);
-		Destroy HUD Text(Global.Mercy_State);
-		Create HUD Text(All Players(All Teams), Custom String("{0} {1}", Round To Integer(Global.Res_CD, Up), Hero Icon String(Hero(
-			Mercy))), Null, Null, Top, -5, Color(White), Color(White), Color(Yellow), Visible To and String, Visible Always);
-		Global.Mercy_State = Last Text ID;
 	}
 }
 
-rule("CORE: (TEAM) MERCY: RES COOLDOWN")
-{
-	event
-	{
-		Ongoing - Global;
-	}
-
-	conditions
-	{
-		Is Waiting For Players == False;
-		Global.Res_CD > 0;
-	}
-
-	actions
-	{
-		Wait(1, Ignore Condition);
-		Global.Res_CD -= 1;
-		Wait(1, Ignore Condition);
-		Global.Res_CD -= 1;
-		Wait(1, Ignore Condition);
-		Global.Res_CD -= 1;
-		Wait(1, Ignore Condition);
-		Global.Res_CD -= 1;
-		Wait(1, Ignore Condition);
-		Global.Res_CD -= 1;
-	}
-}
-
-rule("CORE: (TEAM) MERCY: RES AURA DELETE")
-{
-	event
-	{
-		Ongoing - Each Player;
-		Team 2;
-		All;
-	}
-
-	conditions
-	{
-		Hero Of(Event Player) != Hero(Mercy);
-		Is Waiting For Players == False;
-	}
-
-	actions
-	{
-		Destroy Effect(Event Player.M);
-		Event Player.S = False;
-	}
-}
-
-rule("CORE: (TEAM) MERCY: RES AURA RECREATE")
-{
-	event
-	{
-		Ongoing - Each Player;
-		Team 2;
-		Mercy;
-	}
-
-	conditions
-	{
-		Is Hero Being Played(Hero(Mercy), Team 2) == True;
-		Is Waiting For Players == False;
-	}
-
-	actions
-	{
-		Destroy Effect(Event Player.M);
-		Wait(0.016, Ignore Condition);
-		Create Effect(All Players(All Teams), Ring, Color(Yellow), Event Player, 0.500, Position and Radius);
-		Event Player.M = Last Created Entity;
-		Event Player.S = False;
-		Global.Res_CD = -1;
-		Set Healing Received(Event Player, 100);
-	}
-}
-
-disabled rule("CORE: (TEAM) MERCY: SWITCH")
+rule("CORE: (TEAM) MERCY: SWITCH")
 {
 	event
 	{
@@ -3403,10 +3310,13 @@ disabled rule("CORE: (TEAM) MERCY: SWITCH")
 
 	actions
 	{
-		Stop Healing Modification(Event Player.self_healing);
 		Wait(0.064, Abort When False);
 		Destroy Effect(Event Player.M);
 		Event Player.M = Null;
+		Event Player.S = Null;
+		"Since the rule is supposed to be disabled"
+		Abort;
+		Stop Healing Modification(Event Player.self_healing);
 	}
 }
 
@@ -3471,7 +3381,7 @@ rule("CORE: (TEAM) ALL - GENERAL SWITCH")
 			End;
 		End;
 		Wait(0.016, Ignore Condition);
-		If(Hero Of(Event Player) == Hero(Illari));
+		If(Hero Of(Event Player) == Hero(Illari) || Hero Of(Event Player) == Hero(Jetpack Cat));
 			Set Knockback Dealt(Event Player, 0);
 		Else If(Hero Of(Event Player) == Hero(Zenyatta));
 			Set Knockback Dealt(Event Player, 4);
@@ -3697,7 +3607,6 @@ rule("CORE: (BOSS) REIN - FLAME ON")
 		Event Player.FireStrike == 0;
 		disabled Is Waiting For Players == False;
 		Has Status(Event Player, Hacked) == False;
-		Global.BossFrozen[0] != -1;
 	}
 
 	actions
@@ -3706,7 +3615,8 @@ rule("CORE: (BOSS) REIN - FLAME ON")
 		Event Player.primary_charge += 1;
 		Skip If(Event Player.primary_charge == 0, 5);
 		Set Ability 2 Enabled(Event Player, True);
-		Skip If(Is Waiting For Players, 2);
+		Skip If(Is Waiting For Players, 3);
+		Clear Status(Event Player, Burning);
 		Play Effect(All Players(All Teams), Bad Pickup Effect, Color(Red), Event Player, 1);
 		Set Status(Event Player, Null, Burning, 9999);
 		Skip If(Event Player.primary_charge != 2, 1);
@@ -3750,17 +3660,13 @@ rule("CORE: (BOSS) REIN - FLAME OFF")
 	actions
 	{
 		Stop Chasing Player Variable(Event Player, FireStrike);
-		Event Player.primary_charge = Max(0, Event Player.primary_charge - 1);
-		"Waits 0.500s on a normal swing, OR finishes instantly the moment ANY stun/knockdown/sleep interrupts the cast"
-		Wait Until(!Is Using Ability 2(Event Player), 0.500);
-		Abort If(Has Status(Event Player, Frozen) || Has Status(Event Player, Hacked));
+		Event Player.primary_charge -= 1;
+		Wait(0.500, Ignore Condition);
 		Skip If(Event Player.primary_charge > 0, 3);
 		Set Ability 2 Enabled(Event Player, False);
 		Skip If(Is Waiting For Players, 1);
 		Clear Status(Event Player, Burning);
-		"Waits the remaining 0.480s of a normal swing, OR skips instantly if the swing was already interrupted"
-		Wait Until(!Is Using Ability 2(Event Player), 0.480);
-		Abort If(Has Status(Event Player, Frozen) || Has Status(Event Player, Hacked));
+		Wait(0.300, Ignore Condition);
 		Chase Player Variable At Rate(Event Player, FireStrike, 0, 1, Destination and Rate);
 		Skip If(Event Player.primary_charge != 2, 3);
 		Destroy HUD Text(Global.BOSS_AbilityKey);
@@ -3779,9 +3685,6 @@ rule("CORE: (BOSS) REIN - FLAME OFF")
 			Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red),
 			Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
-		"Wait 1 server tick (0.016s) so if the swing ended naturally at 0.962s, Loop If Condition Is True checks if Swing 2 was buffered"
-		Wait(0.016, Ignore Condition);
-		Loop If Condition Is True;
 	}
 }
 
@@ -3797,68 +3700,17 @@ rule("CORE: (BOSS) REIN - FLAME FROZEN")
 	conditions
 	{
 		Has Status(Event Player, Frozen) == True;
+		disabled Is Waiting For Players == False;
 	}
 
 	actions
 	{
 		Stop Chasing Player Variable(Event Player, FireStrike);
-		"If FireStrike happened to be at 0, bump it to 5 so FLAME ON cannot stay armed"
-		If(Event Player.FireStrike == 0);
-			Event Player.FireStrike = 5;
-		End;
 		Global.BossFrozen = Array(-1, Custom String("Fire Strike"), 2);
 		Call Subroutine(BossFrozenNotification);
 		Set Ability 2 Enabled(Event Player, False);
-		Skip If(Is Waiting For Players, 1);
 		Clear Status(Event Player, Burning);
-	}
-}
-
-rule("CORE: (BOSS) REIN - FIRE THAW")
-{
-	event
-	{
-		Ongoing - Each Player;
-		Team 1;
-		Reinhardt;
-	}
-
-	conditions
-	{
-		Global.BossFrozen[0] == -1;
-		(Event Player.F == 0 || Is Dead(Event Player)) == True;
-	}
-
-	actions
-	{
-		Call Subroutine(BossClearFreeze);
-		"If he is NOT currently Hacked when the thaw finishes, restore his ability & VFX if he has charges"
-		If(!Has Status(Event Player, Hacked));
-			If(Event Player.primary_charge >= 1);
-				Set Ability 2 Enabled(Event Player, True);
-				If(!Is Waiting For Players);
-					Clear Status(Event Player, Burning);
-					Play Effect(All Players(All Teams), Bad Pickup Effect, Color(Red), Event Player, 1);
-					Set Status(Event Player, Null, Burning, 9999);
-				End;
-			End;
-			"If he has fewer than 2 charges, resume ticking down his 5s cooldown from where it paused"
-			If(Event Player.primary_charge < 2);
-				Chase Player Variable At Rate(Event Player, FireStrike, 0, 1, Destination and Rate);
-			End;
-		End;
-		"Recreate the Fire Strike HUD so BossClearFreeze doesn't leave him with no HUD"
-		Destroy HUD Text(Global.BOSS_AbilityKey);
-		If(Event Player.primary_charge == 2);
-			Create HUD Text(All Players(Team 1), Custom String("{0} {0}", Icon String(Fire)), Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
-		Else If(Event Player.primary_charge == 1);
-			Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(Fire), Round To Integer(Event Player.FireStrike, Up)), Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
-		Else;
-			Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(No), Round To Integer(Event Player.FireStrike, Up)), Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
-		End;
-		Global.BOSS_AbilityKey = Last Text ID;
-		Skip If(Is Alive(Event Player), 1);
-		Set Ability 2 Enabled(Event Player, True);
+		Event Player.primary_charge -= 1;
 	}
 }
 
@@ -3873,23 +3725,15 @@ rule("CORE: (BOSS) REIN - FLAME HACKED")
 
 	conditions
 	{
+		Is Waiting For Players == False;
 		Has Status(Event Player, Hacked) == True;
 	}
 
 	actions
 	{
-		Skip If(Is Waiting For Players, 1);
 		Clear Status(Event Player, Burning);
-		Set Ability 2 Enabled(Event Player, False);
 		Stop Chasing Player Variable(Event Player, FireStrike);
-		Event Player.primary_charge = 0;
-		Event Player.FireStrike = 5;
-		Abort If(Global.BossFrozen[0] == -1);
-		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(No), Round To Integer(Event Player.FireStrike, Up)),
-			Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red),
-			Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
+		Event Player.FireStrike = 0;
 	}
 }
 
@@ -3904,15 +3748,16 @@ rule("CORE: (BOSS) REIN - FLAME UNHACKED")
 
 	conditions
 	{
-		Has Status(Event Player, Hacked) == False;
-		Event Player.primary_charge == 0;
-		Event Player.FireStrike == 5;
-		Global.BossFrozen[0] != -1;
+		(Event Player.FireStrike == 0 && !Is Waiting For Players && !Has Status(Event Player, Hacked)) == True;
 	}
 
 	actions
 	{
-		Chase Player Variable At Rate(Event Player, FireStrike, 0, 1, Destination and Rate);
+		Clear Status(Event Player, Burning);
+		Play Effect(All Players(All Teams), Bad Pickup Effect, Color(Red), Event Player, 1);
+		Set Status(Event Player, Null, Burning, 9999);
+		Stop Chasing Player Variable(Event Player, FireStrike);
+		Event Player.FireStrike = 5;
 	}
 }
 
@@ -3927,7 +3772,7 @@ rule("CORE: (BOSS) REIN - SWITCH OFF")
 
 	conditions
 	{
-		Hero Of(Event Player) != Hero(Reinhardt);
+		Players On Hero(Hero(Reinhardt), Team 1) == False;
 		Is Waiting For Players == False;
 	}
 
@@ -3977,7 +3822,7 @@ rule("CORE: (BOSS) REIN - SPAWN")
 	}
 }
 
-rule("CORE: (BOSS) GENJI - DASH AURA ON")
+rule("CORE: (BOSS) GENJI - DASH AURA ON (check: does D have to = 0?)")
 {
 	event
 	{
@@ -3986,15 +3831,22 @@ rule("CORE: (BOSS) GENJI - DASH AURA ON")
 		Genji;
 	}
 
+	conditions
+	{
+		Event Player.D == 0;
+		disabled Is Waiting For Players == False;
+	}
+
 	actions
 	{
 		Allow Button(Event Player, Button(Ability 1));
 		Skip If(Is Waiting For Players, 4);
 		Skip If(Event Player.S == Null, 1);
 		Destroy Effect(Event Player.S);
-		Create Effect(All Players(All Teams), Bad Aura, Color(Lime Green), Event Player, 0.100, Visible To Position and Radius);
+		Create Effect(All Players(Team 2), Bad Aura, Color(Lime Green), Event Player, 0.100, Visible To Position and Radius);
 		Event Player.S = Last Created Entity;
-		Set Ability 1 Enabled(Event Player, True);
+		disabled Stop Chasing Player Variable(Event Player, D);
+		Event Player.D = 1;
 	}
 }
 
@@ -4010,13 +3862,15 @@ rule("CORE: (BOSS) GENJI - DASH AURA OFF")
 	conditions
 	{
 		Is Using Ability 1(Event Player) == True;
+		disabled Is Waiting For Players == False;
 	}
 
 	actions
 	{
 		Skip If(Is Waiting For Players, 1);
 		Destroy Effect(Event Player.S);
-		Set Ability 1 Enabled(Event Player, False);
+		disabled Chase Player Variable At Rate(Event Player, D, 0, 1, Destination and Rate);
+		Event Player.D = 5;
 	}
 }
 
@@ -4029,14 +3883,19 @@ rule("CORE: (BOSS) GENJI - DASH RESET KILL")
 		Genji;
 	}
 
+	conditions
+	{
+		disabled Is Waiting For Players == False;
+	}
+
 	actions
 	{
 		Skip If(Is Waiting For Players, 3);
 		Destroy Effect(Event Player.S);
 		Create Effect(All Players(Team 2), Bad Aura, Color(Lime Green), Event Player, 0.100, Visible To Position and Radius);
 		Event Player.S = Last Created Entity;
-		Wait Until(!Is Using Ability 1(Event Player), 0.400);
-		Set Ability 1 Enabled(Event Player, True);
+		disabled Stop Chasing Player Variable(Event Player, D);
+		Event Player.D = 1;
 	}
 }
 
@@ -4052,6 +3911,7 @@ rule("CORE: (BOSS) GENJI - DASH RESET ULT")
 	conditions
 	{
 		(Is Using Ultimate(Event Player) && Is Button Held(Event Player, Button(Ultimate))) == True;
+		disabled Is Waiting For Players == False;
 	}
 
 	actions
@@ -4060,7 +3920,8 @@ rule("CORE: (BOSS) GENJI - DASH RESET ULT")
 		Destroy Effect(Event Player.S);
 		Create Effect(All Players(Team 2), Bad Aura, Color(Lime Green), Event Player, 0.100, Visible To Position and Radius);
 		Event Player.S = Last Created Entity;
-		Set Ability 1 Enabled(Event Player, True);
+		disabled Stop Chasing Player Variable(Event Player, D);
+		Event Player.D = 1;
 	}
 }
 
@@ -4076,13 +3937,38 @@ rule("CORE: (BOSS) GENJI - SWITCH")
 	conditions
 	{
 		Is Hero Being Played(Hero(Genji), Team 1) == False;
+		disabled Is Waiting For Players == False;
 	}
 
 	actions
 	{
+		disabled Skip If(Is Waiting For Players, 3);
 		Skip If(Event Player.S == Null, 2);
 		Destroy Effect(Event Player.S);
 		Event Player.S = Null;
+		Event Player.D = 0;
+		disabled Skip If(Array Contains(Array(Hero(Mercy), Hero(Symmetra), Hero(Zenyatta), Hero(Torbjörn)), Hero Of(Event Player)), 1);
+		disabled Set Ability 1 Enabled(Event Player, True);
+	}
+}
+
+rule("CORE: (BOSS) GENJI - DASH LOCK/UNLOCK")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Genji;
+	}
+
+	actions
+	{
+		Skip If(Event Player.D == 1, 1);
+		Set Ability 1 Enabled(Event Player, False);
+		Skip If(Event Player.D == 5, 1);
+		Set Ability 1 Enabled(Event Player, True);
+		Wait(0.001, Ignore Condition);
+		Loop If Condition Is True;
 	}
 }
 
@@ -5743,13 +5629,12 @@ rule("CORE: (BOSS) JUNO TANK DMG")
 	{
 		Event Ability == Button(Secondary Fire);
 		Array Contains(Append To Array(Remove From Array(All Tank Heroes, Array(Hero(Doomfist), Hero(Hazard))), Array(Hero(Brigitte), Hero(
-			Torbjörn), Hero(Bastion))), Hero Of(Victim)) == True;
+			Torbjörn), Hero(Bastion), Hero(Mercy))), Hero Of(Victim)) == True;
 	}
 
 	actions
 	{
-		"Deals 1.5x bonus damage"
-		Damage(Victim, Event Player, Event Damage);
+		Damage(Victim, Event Player, Event Damage * 1.500 / 1.450);
 	}
 }
 
@@ -5776,26 +5661,26 @@ rule("CORE: (BOSS) HOG - FLAME ON")
 
 rule("CORE: (BOSS) HOG - FLAME OFF")
 {
-    event
-    {
-        Ongoing - Each Player;
-        Team 1;
-        Roadhog;
-    }
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Roadhog;
+	}
 
-    conditions
-    {
-        Ultimate Charge Percent(Event Player) != 100;
-        Is Using Ultimate(Event Player) == False;
-        Is Waiting For Players == False;
-        Has Status(Event Player, Burning) == True;
-        Event Player.BurnTimer <= 0;
-    }
+	conditions
+	{
+		Ultimate Charge Percent(Event Player) != 100;
+		Is Waiting For Players == False;
+	}
 
-    actions
-    {
-        Clear Status(Event Player, Burning);
-    }
+	actions
+	{
+		Skip If(Is Using Ultimate(Event Player), 1);
+		Clear Status(Event Player, Burning);
+		Wait(0.001, Ignore Condition);
+		Loop If Condition Is True;
+	}
 }
 
 rule("CORE: (BOSS) HOG - SMOKE UP")
@@ -6695,7 +6580,7 @@ rule("CORE: INITIALIZE ROLES (GLOBAL A)")
 			Hanzo), Hero(Genji), Hero(Freja), Hero(Torbjörn), Hero(Sierra), Hero(Shion));
 		Global.A[4] = Array(Hero(Jetpack Cat), Hero(Mizuki), Hero(Zarya), Hero(Ana), Hero(Baptiste), Hero(D.Va), Hero(Illari), Hero(Juno),
 			Hero(Kiriko), Hero(Lúcio), Hero(Anran), Hero(Soldier: 76), Hero(Moira), Hero(Pharah), Hero(Sombra), Hero(
-			Wuyang), Hero(Zenyatta), Hero(Lifeweaver), Hero(Doctrine));
+			Wuyang), Hero(Zenyatta), Hero(Lifeweaver));
 	}
 }
 
@@ -7282,7 +7167,7 @@ rule("ROLES: IN-GAME joiner: TAC FIX")
 	actions
 	{
 		Set Player Allowed Heroes(Event Player, All Heroes);
-		Skip If(Number Of Players(Team 2) < 6, 2);
+		Skip If(Count Of(All Players(Team 2)) < 6, 2);
 		Skip If(Count Of(Filtered Array(All Players(Team 2), Current Array Element.Z[3] == 4)) >= 2, 1);
 		All Players(Team 2).Z[5] = 6;
 	}
@@ -7812,7 +7697,7 @@ rule("CORE: (MSGS) TEAM CHARGE-HUD ERASE")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Ashe), Hero(Anran), Hero(Vendetta)), Hero Of(Event Player)) == False;
+		(Hero Of(Event Player) != Hero(Ashe) && Hero Of(Event Player) != Hero(Anran) && Hero Of(Event Player) != Hero(Vendetta)) == True;
 		"DO NOT REMOVE:"
 		Has Spawned(Event Player) == True;
 	}
@@ -8471,7 +8356,7 @@ rule("CORE: (TEAM) JUNK - STUN ON")
 	{
 		Event Player.Ability_Toggle == True;
 		Is Button Held(Event Player, Button(Ability 2)) == True;
-		(!Event Player.Stunned && !Has Status(Event Player, Rooted)) == True;
+		(Event Player.Stunned != True && !Has Status(Event Player, Rooted)) == True;
 	}
 
 	actions
@@ -9031,7 +8916,7 @@ rule("CORE: (TEAM) BRIG - ARMOUR LEAVE")
 	}
 }
 
-rule("CORE: (TEAM) MERCY - SPAWN VARS")
+rule("CORE: (TEAM) BRIG - MERCY SPAWN VARS")
 {
 	event
 	{
@@ -9044,8 +8929,6 @@ rule("CORE: (TEAM) MERCY - SPAWN VARS")
 	{
 		Global.mercyArmourDead = False;
 		Global.mercyArmourBool = False;
-		Start Healing Modification(Event Player, Event Player, 500, Receivers Healers and Healing Percent);
-		Event Player.self_healing = Last Healing Modification ID;
 	}
 }
 
@@ -9603,7 +9486,7 @@ rule("CORE: (TEAM) ALL - RE-ENABLE SECONDARY")
 	conditions
 	{
 		Has Spawned(Event Player) == True;
-		Array Contains(Array(Hero(D.Va), Hero(Sombra), Hero(Reaper), Hero(Roadhog)), Hero Of(Event Player)) == False;
+		Array Contains(Array(Hero(D.Va), Hero(Sombra), Hero(Reaper)), Hero Of(Event Player)) == False;
 	}
 
 	actions
@@ -9623,7 +9506,7 @@ rule("CORE: (TEAM) ALL - DISABLE SECONDARY FIRE")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Sombra), Hero(Reaper), Hero(Roadhog)), Hero Of(Event Player)) == True;
+		(Hero Of(Event Player) == Hero(Sombra) || Hero Of(Event Player) == Hero(Reaper)) == True;
 	}
 
 	actions
@@ -10504,7 +10387,7 @@ rule("CORE: (BOSS) DISABLE 2nd FIRE")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Baptiste), Hero(Zenyatta), Hero(Illari), Hero(Winston), Hero(Reaper), Hero(Roadhog)), Hero Of(Event Player)) == True;
+		Array Contains(Array(Hero(Baptiste), Hero(Zenyatta), Hero(Illari), Hero(Winston), Hero(Reaper)), Hero Of(Event Player)) == True;
 	}
 
 	actions
@@ -10524,7 +10407,7 @@ rule("CORE: (BOSS) ENABLE 2nd FIRE")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Baptiste), Hero(Zenyatta), Hero(Illari), Hero(Genji), Hero(Winston), Hero(Reaper), Hero(Roadhog)), Hero Of(
+		Array Contains(Array(Hero(Baptiste), Hero(Zenyatta), Hero(Illari), Hero(Genji), Hero(Winston), Hero(Reaper)), Hero Of(
 			Event Player)) != True;
 		Has Spawned(Event Player) == True;
 	}
@@ -10890,26 +10773,6 @@ rule("CORE: (BOSS) JUNO: HEALTH POOL")
 	}
 }
 
-rule("CORE: (BOSS) VEN: HEALTH POOL")
-{
-	event
-	{
-		Ongoing - Each Player;
-		Team 1;
-		Venture;
-	}
-
-	actions
-	{
-		Remove Health Pool From Player(Global.BOSS_HealthPools[0]);
-		Remove Health Pool From Player(Global.BOSS_HealthPools[1]);
-		Add Health Pool To Player(Event Player, Health, 350, True, False);
-		Global.BOSS_HealthPools[0] = Last Created Health Pool;
-		Event Player.base_health = Max Health(Event Player);
-		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
-	}
-}
-
 rule("CORE: (BOSS) SHION: HEALTH POOL")
 {
 	event
@@ -10927,6 +10790,7 @@ rule("CORE: (BOSS) SHION: HEALTH POOL")
 		Global.BOSS_HealthPools[0] = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
+		Set Healing Dealt(Event Player, 100);
 	}
 }
 
@@ -11017,7 +10881,7 @@ rule("CORE: (BOSS) General: REMOVE POOLS")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Genji), Hero(Hanzo), Hero(Widowmaker), Hero(Juno), Hero(Ashe), Hero(Domina), Hero(Echo), Hero(Shion), Hero(Sigma), Hero(Venture),
+		Array Contains(Array(Hero(Genji), Hero(Hanzo), Hero(Widowmaker), Hero(Juno), Hero(Ashe), Hero(Domina), Hero(Echo), Hero(Shion), Hero(Sigma),
 			Hero(Winston)), Hero Of(Event Player)) != True;
 		Has Spawned(Event Player) == True;
 		Is Alive(Event Player) == True;
@@ -11140,6 +11004,37 @@ rule("CORE: (BOSS) ZAR - SIZE")
 	}
 }
 
+rule("CORE: (BOSS) REIN - FIRE THAW")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Reinhardt;
+	}
+
+	conditions
+	{
+		Global.BossFrozen[0] == -1;
+		(Event Player.F == 0 || Is Dead(Event Player)) == True;
+	}
+
+	actions
+	{
+		Call Subroutine(BossClearFreeze);
+		Skip If(Event Player.primary_charge < 1, 4);
+		Set Ability 2 Enabled(Event Player, True);
+		Skip If(Is Waiting For Players, 1);
+		Set Status(Event Player, Null, Burning, 9999);
+		Play Effect(All Players(All Teams), Bad Pickup Effect, Color(Red), Event Player, 1);
+		Event Player.FireStrike = 0;
+		Skip If(Event Player.primary_charge >= 2, 1);
+		Chase Player Variable At Rate(Event Player, FireStrike, 0, 1, Destination and Rate);
+		Skip If(Is Alive(Event Player), 1);
+		Set Ability 2 Enabled(Event Player, True);
+	}
+}
+
 rule("CORE: (BOSS) HOG - ULTIMATE THAW")
 {
 	event
@@ -11218,8 +11113,14 @@ rule("CORE: (BOSS) ASHE - DYNAMITE THAW")
 		Set Ability 2 Enabled(Event Player, True);
 		Set Ability Cooldown(Event Player, Button(Ability 2), Event Player.X[0]);
 		Allow Button(Event Player, Button(Ability 2));
-		Create HUD Text(All Players(Team 1), Ability Icon String(Hero(Ashe), Button(Primary Fire)), Custom String("Take Aim"),
-			Custom String("SCOPED SHOTS TAKE 3 BULLETS"), Left, 1, Color(Rose), Color(Rose), Color(White),
+		Skip If(Event Player.Ability_Bool, 2);
+		Create HUD Text(All Players(Team 1), Ability Icon String(Hero(Ashe), Button(Primary Fire)), Custom String(
+			"Primary Ammo Active | Hold {0} to use/reload the scope", Input Binding String(Button(Secondary Fire))), Custom String(
+			"PRIMARY LOADED:  {0}", Ammo(Event Player, 0)), Left, 1, Color(Rose), Color(White), Color(White), Visible To and String,
+			Default Visibility);
+		Skip(1);
+		Create HUD Text(All Players(Team 1), Ability Icon String(Hero(Ashe), Button(Primary Fire)), Custom String("Scope Ammo Active"),
+			Custom String("SCOPE LOADED:  {0}", Ammo(Event Player, 0)), Left, 1, Color(Rose), Color(Rose), Color(White),
 			Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
 		Event Player.X[0] = 0;
@@ -11576,8 +11477,8 @@ rule("CORE: (TEAM) MERCY - PHARAH MERCY BEACON OUT RANGE")
 	conditions
 	{
 		Is True For Any(Players On Hero(Hero(Pharah), Team 2), Current Array Element.Ability_Bool == True) == True;
-		Distance Between(Vector(X Component Of(Global.MercyBeacon[0]), Y Component Of(Position Of(Event Player)), Z Component Of(
-			Global.MercyBeacon[0])), Event Player) > 5;
+		(Absolute Value(X Component Of(Global.MercyBeacon[0]) - X Component Of(Position Of(Event Player))) > 5 || Absolute Value(
+			Z Component Of(Global.MercyBeacon[0]) - Z Component Of(Position Of(Event Player))) > 5) == True;
 	}
 
 	actions
@@ -11603,8 +11504,8 @@ rule("CORE: (TEAM) MERCY - PHARAH MERCY BEACON IN RANGE")
 	conditions
 	{
 		Is True For Any(Players On Hero(Hero(Pharah), Team 2), Current Array Element.Ability_Bool == True) == True;
-		Distance Between(Vector(X Component Of(Global.MercyBeacon[0]), Y Component Of(Position Of(Event Player)), Z Component Of(
-			Global.MercyBeacon[0])), Event Player) <= 5;
+		Absolute Value(X Component Of(Global.MercyBeacon[0]) - X Component Of(Position Of(Event Player))) <= 5;
+		Absolute Value(Z Component Of(Global.MercyBeacon[0]) - Z Component Of(Position Of(Event Player))) <= 5;
 	}
 
 	actions
@@ -11632,8 +11533,8 @@ rule("CORE: (TEAM) MERCY - PHARAH MERCY BEACON USE")
 		Is True For Any(Players On Hero(Hero(Pharah), Team 2), Current Array Element.Ability_Bool == True) == True;
 		Is Alive(Event Player) == True;
 		Is Button Held(Event Player, Button(Interact)) == True;
-		Distance Between(Vector(X Component Of(Global.MercyBeacon[0]), Y Component Of(Position Of(Event Player)), Z Component Of(
-			Global.MercyBeacon[0])), Event Player) <= 5;
+		Absolute Value(X Component Of(Global.MercyBeacon[0]) - X Component Of(Position Of(Event Player))) <= 5;
+		Absolute Value(Z Component Of(Global.MercyBeacon[0]) - Z Component Of(Position Of(Event Player))) <= 5;
 	}
 
 	actions
@@ -11836,7 +11737,25 @@ rule("CORE: (BOSS) GENJI: SHIELD POOL")
 	}
 }
 
-rule("CORE: (BOSS) ASHE - SCOPE SHOT")
+rule("CORE: (BOSS) ASHE - SPAWN")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Ashe;
+	}
+
+	actions
+	{
+		Stop Chasing Player Variable(Event Player, primary_charge);
+		Event Player.primary_charge = 6;
+		Stop Chasing Player Variable(Event Player, secondary_charge);
+		Event Player.secondary_charge = 2;
+	}
+}
+
+rule("CORE: (BOSS) ASHE - SCOPE AMMO")
 {
 	event
 	{
@@ -11847,13 +11766,40 @@ rule("CORE: (BOSS) ASHE - SCOPE SHOT")
 
 	conditions
 	{
-		Is Firing Secondary(Event Player) == True;
-		Is Firing Primary(Event Player) == True;
+		Is Button Held(Event Player, Button(Secondary Fire)) == True;
+		Event Player.Ability_Bool == False;
 	}
 
 	actions
 	{
-		Set Ammo(Event Player, 0, Max(Ammo(Event Player, 0) - 2, 0));
+		Event Player.primary_charge = Ammo(Event Player, 0);
+		Set Max Ammo(Event Player, 0, 2);
+		Event Player.Ability_Bool = True;
+		Set Ammo(Event Player, 0, Event Player.secondary_charge);
+	}
+}
+
+rule("CORE: (BOSS) ASHE - HIP AMMO")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Ashe;
+	}
+
+	conditions
+	{
+		Is Button Held(Event Player, Button(Secondary Fire)) == False;
+		Event Player.Ability_Bool == True;
+	}
+
+	actions
+	{
+		Set Max Ammo(Event Player, 0, 6);
+		Event Player.secondary_charge = Ammo(Event Player, 0);
+		Event Player.Ability_Bool = False;
+		Set Ammo(Event Player, 0, Event Player.primary_charge);
 	}
 }
 
@@ -11911,7 +11857,7 @@ rule("CORE: (TEAM) ALL - ROLE HUD")
 	conditions
 	{
 		Is Alive(Event Player) == True;
-		Array Contains(Array(Hero(Pharah), Hero(Lúcio), Hero(Vendetta)), Hero Of(Event Player)) == False;
+		(Hero Of(Event Player) != Hero(Pharah) && Hero Of(Event Player) != Hero(Lúcio) && Hero Of(Event Player) != Hero(Vendetta)) == True;
 		Has Spawned(Event Player) == True;
 	}
 
@@ -12165,32 +12111,6 @@ rule("CORE: (TEAM) MOIRA - USE DMG ORB HUD")
 	}
 }
 
-rule("CORE: (MSGS) -6 RES COOLDOWN BUG")
-{
-	event
-	{
-		Ongoing - Global;
-	}
-
-	conditions
-	{
-		Is Hero Being Played(Hero(Mercy), Team 2) == True;
-		Global.Res_CD == -6;
-		Is Alive(Players On Hero(Hero(Mercy), Team 2)) == True;
-	}
-
-	actions
-	{
-		Stop Chasing Global Variable(Res_CD);
-		Global.Res_CD = -1;
-		Destroy HUD Text(Global.Mercy_State);
-		Create HUD Text(All Players(All Teams), Custom String("{0} {1}", Ability Icon String(Hero(Mercy), Button(Ability 2)),
-			Hero Icon String(Hero(Mercy))), Null, Null, Top, -5, Color(Yellow), Color(White), Color(Orange), Visible To and String,
-			Visible Always);
-		Global.Mercy_State = Last Text ID;
-	}
-}
-
 rule("CORE: (TEAM) ALL - NO AOE HEAL")
 {
 	event
@@ -12408,7 +12328,8 @@ rule("CORE: (TEAM) ALL - ABILITY 2 ON")
 	conditions
 	{
 		Has Spawned(Event Player) == True;
-		Array Contains(Array(Hero(Pharah), Hero(Junkrat), Hero(Genji), Hero(Zenyatta)), Hero Of(Event Player)) == False;
+		(Hero Of(Event Player) != Hero(Pharah) && Hero Of(Event Player) != Hero(Junkrat) && Hero Of(Event Player) != Hero(Genji)
+			&& Hero Of(Event Player) != Hero(Zenyatta)) == True;
 	}
 
 	actions
@@ -12540,8 +12461,8 @@ rule("CORE: (TEAM) RAM - DRAW AOE RING")
 	conditions
 	{
 		Is Alive(Event Player) == True;
-		(!Has Status(Event Player, Stunned) && !Has Status(Event Player, Knocked Down) && !Has Status(Event Player, Frozen)
-			 && !Has Status(Event Player, Asleep) && !Has Status(Event Player, Hacked) && True) == True;
+		(Has Status(Event Player, Stunned) != True && Has Status(Event Player, Knocked Down) != True && Has Status(Event Player, Frozen)
+			!= True && Has Status(Event Player, Asleep) != True && Has Status(Event Player, Hacked) != True && True) == True;
 	}
 
 	actions
@@ -12590,7 +12511,7 @@ rule("CORE: (TEAM) ALL - ULT LOSS")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Zenyatta), Hero(Winston), Hero(Vendetta)), Hero Of(Event Player)) == True;
+		(Hero Of(Event Player) == Hero(Winston) || Hero Of(Event Player) == Hero(Zenyatta)) == True;
 	}
 
 	actions
@@ -12600,7 +12521,22 @@ rule("CORE: (TEAM) ALL - ULT LOSS")
 		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) - 12);
 		Skip If(Hero Of(Event Player) != Hero(Winston), 1);
 		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) - 50);
-		Skip If(Hero Of(Event Player) != Hero(Vendetta), 1);
+		Skip If(Ultimate Charge Percent(Event Player) >= 0, 1);
+		Set Ultimate Charge(Event Player, 0);
+	}
+}
+
+rule("CORE: (TEAM) VENDETTA - ULT LOSS")
+{
+	event
+	{
+		Player Died;
+		Team 2;
+		Vendetta;
+	}
+
+	actions
+	{
 		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) - Ultimate Charge Percent(Event Player) * (
 			Ultimate Charge Percent(Event Player) / 100));
 		Skip If(Ultimate Charge Percent(Event Player) >= 0, 1);
@@ -12865,7 +12801,7 @@ rule("CORE: (TEAM) D.MON: MECH HEALTH")
 		Remove Health Pool From Player(Event Player.armour_pool);
 		Add Health Pool To Player(Event Player, Health, 11.538, True, False);
 		Event Player.health_pool = Last Created Health Pool;
-		Add Health Pool To Player(Event Player, Armor, 17.3064, True, False);
+		Add Health Pool To Player(Event Player, Armor, 11.537, True, False);
 		Event Player.armour_pool = Last Created Health Pool;
 		Set Max Health(Event Player, 100);
 		Wait(0.016, Ignore Condition);
@@ -13305,9 +13241,6 @@ rule("CORE: (ALL) SET SPAWN")
 	{
 		Event Player.SpawnStats[0] = Position Of(Event Player);
 		Event Player.SpawnStats[1] = Ultimate Charge Percent(Event Player);
-		If(Hero Of(Event Player) == Hero(Wrecking Ball) && Team Of(Event Player) == Team 2);
-			Event Player.SpawnStats[1] = 15;
-		End;
 	}
 }
 
@@ -13412,7 +13345,7 @@ rule("CORE: (BOSS) ALL - CLEAR CHARGE HUD")
 	conditions
 	{
 		Has Spawned(Event Player) == True;
-		Array Contains(Array(Hero(Genji), Hero(Sombra), Hero(Reinhardt), Hero(Echo), Hero(Ramattra)), Hero Of(Event Player)) == False;
+		Array Contains(Array(Hero(Ashe), Hero(Genji), Hero(Sombra), Hero(Reinhardt), Hero(Echo), Hero(Ramattra)), Hero Of(Event Player)) == False;
 	}
 
 	actions
@@ -13420,6 +13353,68 @@ rule("CORE: (BOSS) ALL - CLEAR CHARGE HUD")
 		Destroy HUD Text(Event Player.charge_hud);
 		Destroy HUD Text(Event Player.charge_hud[0]);
 		Destroy Progress Bar HUD Text(Event Player.charge_hud[1]);
+	}
+}
+
+rule("CORE: (BOSS) ASHE - HIP AMMO MID")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Ashe;
+	}
+
+	conditions
+	{
+		Event Player.Ability_Bool == False;
+	}
+
+	actions
+	{
+		Destroy HUD Text(Event Player.charge_hud);
+		Skip If(Is Waiting For Players, 2);
+		Create HUD Text(Event Player, Null, Null, Custom String(
+			"   \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n                                        {0} | {1}",
+			Ammo(Event Player, 0), Event Player.secondary_charge), Top, 8, Color(White), Color(White), Color(Rose), Visible To and String,
+			Default Visibility);
+		Skip(1);
+		Create HUD Text(Event Player, Null, Null, Custom String(
+			"   \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n                                         {0} | {1}", Ammo(
+			Event Player, 0), Event Player.secondary_charge), Top, 8, Color(White), Color(White), Color(Rose), Visible To and String,
+			Default Visibility);
+		Event Player.charge_hud = Last Text ID;
+	}
+}
+
+rule("CORE: (BOSS) ASHE - SCOPE AMMO MID")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Ashe;
+	}
+
+	conditions
+	{
+		Event Player.Ability_Bool == True;
+	}
+
+	actions
+	{
+		Destroy HUD Text(Event Player.charge_hud);
+		Skip If(Is Waiting For Players, 2);
+		Create HUD Text(Event Player, Null, Null, Custom String(
+			"   \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n                                        {0} | {1}",
+			Ammo(Event Player, 0), Event Player.primary_charge), Top, 8, Color(White), Color(White), Color(Rose), Visible To and String,
+			Default Visibility);
+		Skip(1);
+		Create HUD Text(Event Player, Null, Null, Custom String(
+			"   \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n                                         {0} | {1}", Ammo(
+			Event Player, 0), Event Player.primary_charge), Top, 8, Color(White), Color(White), Color(Rose), Visible To and String,
+			Default Visibility);
+		Event Player.charge_hud = Last Text ID;
 	}
 }
 
@@ -13518,10 +13513,7 @@ rule("CORE: (TEAM) ALL - ABILITY 1 SET")
 
 	actions
 	{
-		Skip If(Hero Of(Event Player) == Hero(Sombra), 2);
 		Set Ability 1 Enabled(Event Player, True);
-		Abort;
-		Set Ability 1 Enabled(Event Player, False);
 	}
 }
 
@@ -13747,12 +13739,6 @@ rule("CORE: (TEAM) REAP - SPAWN ABILITY HUD")
 		Reaper;
 	}
 
-	Conditions
-	{
-		"DO NOT REMOVE"
-		Has Spawned(Event Player) == True;
-	}
-
 	actions
 	{
 		Event Player.primary_charge = 0;
@@ -13929,7 +13915,7 @@ rule("CORE: (TEAM) REAP - ENERGY BUFFS")
 	actions
 	{
 		Set Damage Dealt(Event Player, 140);
-		Add Health Pool To Player(Event Player, Health, 100, False, False);
+		Add Health Pool To Player(Event Player, Health, 125, False, False);
 		Event Player.shield_pool = Last Created Health Pool;
 		Set Move Speed(Event Player, 125);
 		Set Ammo(Event Player, 0, 16);
@@ -14138,7 +14124,8 @@ rule("CORE: (TEAM) PHARAH - FIX STUCK BEACON")
 
 	conditions
 	{
-		(!Is Hero Being Played(Hero(Pharah), Team 2) || Is True For All(Players On Hero(Hero(Pharah), Team 2), Current Array Element.Ability_Bool == False)) == True;
+		(!Is Hero Being Played(Hero(Pharah), Team 2) || Is True For All(Filtered Array(All Players(Team 2), Hero Of(
+			Current Array Element) == Hero(Pharah)), Current Array Element.Ability_Bool == False)) == True;
 	}
 
 	actions
@@ -14745,27 +14732,6 @@ rule("CORE: (TEAM) BAP - SK HEAL ULT CHARGE")
 	}
 }
 
-rule("CORE: (TEAM) HAM - SPAWN")
-{
-	event
-	{
-		Ongoing - Each Player;
-		Team 2;
-		Wrecking Ball;
-	}
-
-	conditions
-	{
-		"DO NOT REMOVE"
-		(Has Spawned(Event Player) == True || Event Player.current_hero != Hero(Wrecking Ball)) == True;
-	}
-
-	actions
-	{
-		Set Ultimate Charge(Event Player, Max(Ultimate Charge Percent(Event Player), 15));
-	}
-}
-
 rule("CORE: (TEAM) HAM - NO SLAM")
 {
 	event
@@ -15079,7 +15045,7 @@ rule("CORE: (BOSS) KIRI - SPAWN")
 	}
 }
 
-rule("CORE: (BOSS) ASHE - SPAWN HUD")
+rule("CORE: (BOSS) ASHE - SCOPE HUD")
 {
 	event
 	{
@@ -15088,12 +15054,42 @@ rule("CORE: (BOSS) ASHE - SPAWN HUD")
 		Ashe;
 	}
 
+	conditions
+	{
+		Event Player.Ability_Bool == True;
+	}
+
 	actions
 	{
 		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Ability Icon String(Hero(Ashe), Button(Primary Fire)), Custom String("Take Aim"),
-			Custom String("SCOPED SHOTS TAKE 3 BULLETS"), Left, 1, Color(Rose), Color(Rose), Color(White),
+		Create HUD Text(All Players(Team 1), Ability Icon String(Hero(Ashe), Button(Primary Fire)), Custom String("Scope Ammo Active"),
+			Custom String("SCOPE LOADED:  {0}", Ammo(Event Player, 0)), Left, 1, Color(Rose), Color(Rose), Color(White),
 			Visible To and String, Default Visibility);
+		Global.BOSS_AbilityKey = Last Text ID;
+	}
+}
+
+rule("CORE: (BOSS) ASHE - HIP HUD")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 1;
+		Ashe;
+	}
+
+	conditions
+	{
+		Event Player.Ability_Bool == False;
+	}
+
+	actions
+	{
+		Destroy HUD Text(Global.BOSS_AbilityKey);
+		Create HUD Text(All Players(Team 1), Ability Icon String(Hero(Ashe), Button(Primary Fire)), Custom String(
+			"Primary Ammo Active | Hold {0} to use/reload the scope", Input Binding String(Button(Secondary Fire))), Custom String(
+			"PRIMARY LOADED:  {0}", Ammo(Event Player, 0)), Left, 1, Color(Rose), Color(White), Color(White), Visible To and String,
+			Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
 	}
 }
@@ -15603,6 +15599,28 @@ rule("CORE: (BOSS) ECHO - P.C. DUPE")
 	}
 }
 
+rule("CORE: (ALL) MOIRA - FADE JUMP")
+{
+	event
+	{
+		Ongoing - Each Player;
+		All;
+		Moira;
+	}
+
+	conditions
+	{
+		Is Using Ability 1(Event Player) == True;
+	}
+
+	actions
+	{
+		Set Jump Vertical Speed(Event Player, 40);
+		Wait Until(!Is Using Ability 1(Event Player), 1);
+		Set Jump Vertical Speed(Event Player, 100);
+	}
+}
+
 rule("CORE: (BOSS) ECHO - NO ULTIMATE")
 {
 	event
@@ -15766,7 +15784,7 @@ rule("CORE: (TEAM) SOMBRA - HUD")
 		Destroy Progress Bar HUD Text(Event Player.team_abilityHUD[0]);
 		Wait(0.016, Ignore Condition);
 		Create HUD Text(Event Player, Ability Icon String(Hero(Sombra), Button(Ultimate)), Custom String(
-			"EMP DESTROYS ALL SHIELDS AND OVERHEALTH"), Custom String("EMP HACK"), Left, 10, Color(Violet), Color(White), Color(
+			"HIT THE BOSS WITH VIRUS TO CHARGE EMP QUICKLY"), Custom String("EMP HACK"), Left, 10, Color(Violet), Color(White), Color(
 			Rose), Visible To and String, Default Visibility);
 		Event Player.team_abilityHUD[0] = Last Text ID;
 		Event Player.Ability_Bool = False;
@@ -17269,9 +17287,9 @@ rule("CORE: (ALL) JQ - SHOUT HP")
 	{
 		Remove Health Pool From Player(Event Player.shield_pool);
 		Skip If(Team Of(Event Player) == Team 2, 2);
-		Add Health Pool To Player(Event Player, Health, 117.647, False, False);
+		Add Health Pool To Player(Event Player, Health, 80, False, False);
 		Skip(1);
-		Add Health Pool To Player(Event Player, Health, 125, False, False);
+		Add Health Pool To Player(Event Player, Health, 10, False, False);
 		Event Player.shield_pool = Last Created Health Pool;
 		Wait(4, Ignore Condition);
 		Remove Health Pool From Player(Event Player.armour_pool);
@@ -17446,7 +17464,8 @@ rule("CORE: (TEAM) ANA - NADE a 40")
 	{
 		Event Ability == Button(Ability 2);
 		Normalized Health(Healee) <= 0.750;
-		Array Contains(Append To Array(Global.A[1], Array(Hero(Bastion), Hero(Torbjörn))), Hero Of(Healee)) == True;
+		(Is True For Any(Global.A[1], Current Array Element == Hero Of(Healee)) || Hero Of(Healee) == Hero(Torbjörn) || Hero Of(Healee)
+			== Hero(Bastion)) == True;
 	}
 
 	actions
@@ -17838,7 +17857,7 @@ rule("CORE: (TEAM) LUCIO - MEGA AMP END")
 
 	conditions
 	{
-		(Is In Alternate Form(Event Player) || Is Dead(Event Player) || Is Communicating Any Emote(Event Player)
+		(Is In Alternate Form(Event Player) || Is Alive(Event Player) == False || Is Communicating Any Emote(Event Player)
 			 || !Is Using Ability 2(Event Player)) == True;
 		Event Player.primary_charge < 100;
 		Event Player.Ability_Bool == True;
@@ -18216,33 +18235,46 @@ rule("CORE: (TEAM) ALL - HARD COOLDOWNS")
 	conditions
 	{
 		Is Waiting For Players == False;
-		Array Contains(Array(Hero(Ana), Hero(Reinhardt), Hero(Sombra), Hero(Orisa), Hero(Mei), Hero(Baptiste), Hero(Sigma), Hero(Kiriko), Hero(Lifeweaver), Hero(Mauga),
-			Hero(Genji), Hero(Lúcio), Hero(Brigitte)), Hero Of(Event Player)) == True;
+		Array Contains(Array(Hero(Reinhardt), Hero(Mei), Hero(Sigma), Hero(Brigitte), Hero(Orisa), Hero(Genji), Hero(Ana), Hero(Baptiste),
+			Hero(Lúcio), Hero(Kiriko), Hero(Lifeweaver), Hero(Sombra), Hero(Mauga)), Hero Of(Event Player)) == True;
 		Is Dead(Event Player) == True;
 	}
 
 	actions
 	{
-		If(Array Contains(Array(Hero(Ana), Hero(Reinhardt), Hero(Sombra)), Hero Of(Event Player)));
-			Event Player.CD_saver = Array(Button(Ability 1), 9);
-		Else If(Array Contains(Array(Hero(Orisa), Hero(Mei), Hero(Baptiste), Hero(Sigma), Hero(Kiriko), Hero(Lifeweaver), Hero(Mauga),
-			Hero(Genji)), Hero Of(Event Player)));
-			Wait(5.100, Abort When False);
-			Event Player.CD_saver = Array(Button(Ability 2), 3.900);
-		Else If(Array Contains(Array(Hero(Lúcio)), Hero Of(Event Player)));
-			Wait(5, Abort When False);
-			Event Player.CD_saver = Array(Button(Secondary Fire), 4);
-		Else If(Array Contains(Array(Hero(Brigitte)), Hero Of(Event Player)));
-			Wait(5, Abort When False);
-			Event Player.CD_saver = Array(Button(Primary Fire), 4);
-		End;
-		Abort If(Ability Cooldown(Event Player, Event Player.CD_saver[0]) <= Event Player.CD_saver[1]);
-		Event Player.CD_saver[2] = Ability Cooldown(Event Player, Event Player.CD_saver[0]) - Event Player.CD_saver[1];
-		Event Player.CD_saver[3] = Hero Of(Event Player);
+		Skip If(!Array Contains(Array(Hero(Ana), Hero(Reinhardt), Hero(Sombra)), Hero Of(Event Player)), 6);
+		Abort If(Ability Cooldown(Event Player, Button(Ability 1)) <= 9);
+		Event Player.CD_saver = Ability Cooldown(Event Player, Button(Ability 1));
 		Wait Until(Is Alive(Event Player), 9);
-		Abort If(Hero Of(Event Player) != Event Player.CD_saver[3]);
-		Abort If(Ability Cooldown(Event Player, Event Player.CD_saver[0]) > Event Player.CD_saver[2]);
-		Set Ability Cooldown(Event Player, Event Player.CD_saver[0], Event Player.CD_saver[2] + 2);
+		Skip If(!Array Contains(Array(Hero(Ana), Hero(Reinhardt), Hero(Sombra)), Hero Of(Event Player)), 2);
+		Skip If(Ability Cooldown(Event Player, Button(Ability 1)) > Event Player.CD_saver - 9, 1);
+		Set Ability Cooldown(Event Player, Button(Ability 1), Event Player.CD_saver - 7);
+		Skip If(!Array Contains(Array(Hero(Orisa), Hero(Mei), Hero(Baptiste), Hero(Sigma), Hero(Kiriko), Hero(Lifeweaver), Hero(Mauga),
+			Hero(Genji)), Hero Of(Event Player)), 7);
+		Wait(5.100, Abort When False);
+		Abort If(Ability Cooldown(Event Player, Button(Ability 2)) <= 3.900);
+		Event Player.CD_saver = Ability Cooldown(Event Player, Button(Ability 2));
+		Wait Until(Is Alive(Event Player), 9);
+		Skip If(!Array Contains(Array(Hero(Orisa), Hero(Mei), Hero(Baptiste), Hero(Sigma), Hero(Kiriko), Hero(Lifeweaver), Hero(Mauga),
+			Hero(Genji)), Hero Of(Event Player)), 2);
+		Skip If(Ability Cooldown(Event Player, Button(Ability 2)) > Event Player.CD_saver - 3.900, 1);
+		Set Ability Cooldown(Event Player, Button(Ability 2), Event Player.CD_saver - 1.900);
+		Skip If(Hero Of(Event Player) != Hero(Lúcio), 7);
+		Wait(5, Abort When False);
+		Abort If(Ability Cooldown(Event Player, Button(Secondary Fire)) <= 4);
+		Event Player.CD_saver = Ability Cooldown(Event Player, Button(Secondary Fire));
+		Wait Until(Is Alive(Event Player), 9);
+		Skip If(Hero Of(Event Player) != Hero(Lúcio), 2);
+		Skip If(Ability Cooldown(Event Player, Button(Secondary Fire)) > Event Player.CD_saver - 4, 1);
+		Set Ability Cooldown(Event Player, Button(Secondary Fire), Event Player.CD_saver - 2);
+		Skip If(Hero Of(Event Player) != Hero(Brigitte), 7);
+		Wait(5, Abort When False);
+		Abort If(Ability Cooldown(Event Player, Button(Primary Fire)) <= 4);
+		Event Player.CD_saver = Ability Cooldown(Event Player, Button(Primary Fire));
+		Wait Until(Is Alive(Event Player), 9);
+		Skip If(Hero Of(Event Player) != Hero(Brigitte), 2);
+		Skip If(Ability Cooldown(Event Player, Button(Primary Fire)) > Event Player.CD_saver - 4, 1);
+		Set Ability Cooldown(Event Player, Button(Primary Fire), Event Player.CD_saver - 2);
 	}
 }
 
@@ -18461,7 +18493,7 @@ rule("CORE: (TEAM) JQ knife stun")
 		Wait Until(Is Dead(Event Player), 12);
 		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Event Player.secondary_charge = 0;
-		Abort If(Hero Of(Event Player) != Hero(Junker Queen));
+		Skip If(Hero Of(Event Player) != Hero(Junker Queen), 5);
 		Destroy HUD Text(Event Player.team_abilityHUD[0]);
 		Wait(0.016, Ignore Condition);
 		Create HUD Text(Event Player, Custom String("{0} {1}", Ability Icon String(Hero(Junker Queen), Button(Secondary Fire)),
@@ -18791,7 +18823,10 @@ rule("CORE: (BOSS) RAM JUMP")
 		Create HUD Text(All Players(Team 1), Round To Integer(Event Player.secondary_charge, Up), Custom String("Cooldown"), Custom String(
 			"NEMESIS JUMP"), Left, 1, Color(Orange), Color(White), Color(Rose), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
-		Apply Impulse(Event Player, Up, (Event Player.primary_charge < 2.500 ? 12.500 : 5 * Event Player.primary_charge), To World, Cancel Contrary Motion);
+		Skip If(Event Player.primary_charge < 2.500, 2);
+		Apply Impulse(Event Player, Up, 5 * Event Player.primary_charge, To World, Cancel Contrary Motion);
+		Skip(1);
+		Apply Impulse(Event Player, Up, 12.500, To World, Cancel Contrary Motion);
 		Play Effect(All Players(All Teams), Ring Explosion, Color(Rose), Event Player, 4);
 		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Event Player, 100);
 		Wait(0.200, Ignore Condition);
@@ -18990,7 +19025,7 @@ rule("(BOSS) KIRIKO STEP AIM")
 	{
 		Event Player.Ability_Bool == False;
 		Event Player.primary_charge == 0;
-		Is True For Any(All Living Players(Team 2), (Is In View Angle(Event Player,
+		Is True For Any(Filtered Array(All Players(Team 2), Is Alive(Current Array Element)), (Is In View Angle(Event Player,
 			Current Array Element, 3) && Is In Line of Sight(Eye Position(Event Player), Current Array Element, Barriers Do Not Block LOS))
 			== True) == True;
 		Is In Line of Sight(Eye Position(Player Closest To Reticle(Event Player, Team 2)), Eye Position(Player Closest To Reticle(
@@ -19113,13 +19148,12 @@ rule("CORE: (BOSS) Bastion turret jump")
 	conditions
 	{
 		Is Using Ability 1(Event Player) == True;
-		Is On Ground(Event Player) == True;
 	}
 
 	actions
 	{
 		Set Jump Vertical Speed(Event Player, 5);
-		Wait Until((!Is Using Ability 1(Event Player) || Hero Of(Event Player) != Hero(Bastion)), 7);
+		Wait Until((!Is Using Ability 1(Event Player) || Hero Of(Event Player) != Hero(Bastion)) == True, 7);
 		Set Jump Vertical Speed(Event Player, 100);
 	}
 }
@@ -19159,7 +19193,7 @@ rule("CORE: (BOSS) RAM RESPAWN")
 		Skip If(!Is Waiting For Players, 6);
 		Call Subroutine(BossRamJumpSet);
 		Wait Until(Is Alive(Event Player), 8);
-		Abort If(Hero Of(Event Player) != Hero(Ramattra));
+		Skip If(Hero Of(Event Player) != Hero(Ramattra), 4);
 		Wait(4, Ignore Condition);
 		Allow Button(Event Player, Button(Ultimate));
 		Press Button(Event Player, Button(Ultimate));
@@ -19329,7 +19363,7 @@ rule("CORE: (ALL) WIDOW - SMG AMMO")
 	{
 		Skip If(Ammo(Event Player, 0) > 3, 2);
 		Set Ammo(Event Player, 0, 0);
-		Abort;
+		Skip(1);
 		Set Ammo(Event Player, 0, Ammo(Event Player, 0) - 1);
 	}
 }
@@ -19407,7 +19441,8 @@ rule("(BOSS) WIDOW - SCOPED DAMAGE")
 	{
 		"Divide Event Damage by Damage Dealt hero stat"
 		Damage(Victim, Event Player, Event Damage / 1.250);
-		Skip If(!(Array Contains(Array(Hero(Mauga), Hero(Orisa), Hero(Roadhog), Hero(Zarya)), Hero Of(Victim)) || Event Was Critical Hit), 1);
+		Skip If(!(Array Contains(Append To Array(Append To Array(Append To Array(Append To Array(Empty Array, Hero(Mauga)), Hero(Orisa)),
+			Hero(Roadhog)), Hero(Zarya)), Hero Of(Victim)) || Event Was Critical Hit), 1);
 		Damage(Victim, Event Player, Event Damage * 0.666 / 1.250);
 	}
 }
@@ -20156,6 +20191,7 @@ rule("CORE: (BOSS) FROZEN NOTIFICATION")
 		Stop Chasing Player Variable(Event Player, F);
 		Event Player.F = 15;
 		Chase Player Variable At Rate(Event Player, F, 0, 1, Destination and Rate);
+		disabled Small Message(Event Player, Custom String("{0} Frozen: {1} seconds", Global.BossFrozen[1], Event Player.F));
 		Destroy HUD Text(Global.BOSS_AbilityKey);
 		Create HUD Text(Event Player, Custom String("{0} {1}", Ability Icon String(Hero(Mei), Button(Ultimate)), Round To Integer(
 			Event Player.F, Up)), Custom String("THAWING"), Global.BossFrozen[1], Left, 1, Color(Sky Blue), Color(White), Color(Sky Blue),
@@ -20165,8 +20201,6 @@ rule("CORE: (BOSS) FROZEN NOTIFICATION")
 		Skip If(Is Waiting For Players, 2);
 		Create Effect(All Players(All Teams), Cloud, Color(White), Event Player, Global.BossFrozen[2], Visible To Position and Radius);
 		Event Player.PlayerFX_3 = Last Created Entity;
-		Wait(0.100, Ignore Condition);
-		Small Message(Event Player, Custom String("{0} Frozen: {1} seconds", Global.BossFrozen[1], Round To Integer(Event Player.F, Up)));
 	}
 }
 
