@@ -3712,22 +3712,10 @@ rule("CORE: (BOSS) REIN - FLAME ON")
 		Skip If(Event Player.primary_charge != 2, 1);
 		Stop Chasing Player Variable(Event Player, FireStrike);
 		Event Player.FireStrike = 5;
-		Skip If(Event Player.primary_charge != 2, 3);
 		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {0}", Icon String(Fire)), Custom String("CHARGES OF"), Custom String(
-			"FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
-		Skip If(Event Player.primary_charge != 1, 3);
-		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(Fire), Round To Integer(Event Player.FireStrike, Up)),
-			Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red),
-			Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
-		Skip If(Event Player.primary_charge != 0, 3);
-		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(No), Round To Integer(Event Player.FireStrike, Up)),
-			Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red),
-			Visible To and String, Default Visibility);
+		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", (Event Player.primary_charge > 0 ? Icon String(Fire) : Icon String(No)),
+			(Event Player.primary_charge > 1 ? Icon String(Fire) : Round To Integer(Event Player.FireStrike, Up))), Custom String("CHARGES OF"), 
+			Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
 	}
 }
@@ -3762,22 +3750,10 @@ rule("CORE: (BOSS) REIN - FLAME OFF")
 		Wait Until(!Is Using Ability 2(Event Player), 0.480);
 		Abort If(Has Status(Event Player, Frozen) || Has Status(Event Player, Hacked));
 		Chase Player Variable At Rate(Event Player, FireStrike, 0, 1, Destination and Rate);
-		Skip If(Event Player.primary_charge != 2, 3);
 		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {0}", Icon String(Fire)), Custom String("CHARGES OF"), Custom String(
-			"FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
-		Skip If(Event Player.primary_charge != 1, 3);
-		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(Fire), Round To Integer(Event Player.FireStrike, Up)),
-			Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red),
-			Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
-		Skip If(Event Player.primary_charge != 0, 3);
-		Destroy HUD Text(Global.BOSS_AbilityKey);
-		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", Icon String(No), Round To Integer(Event Player.FireStrike, Up)),
-			Custom String("CHARGES OF"), Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red),
-			Visible To and String, Default Visibility);
+		Create HUD Text(All Players(Team 1), Custom String("{0} {1}", (Event Player.primary_charge > 0 ? Icon String(Fire) : Icon String(No)),
+			(Event Player.primary_charge > 1 ? Icon String(Fire) : Round To Integer(Event Player.FireStrike, Up))), Custom String("CHARGES OF"), 
+			Custom String("FIRE STRIKE"), Left, 1, Color(Red), Color(White), Color(Red), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
 		"Wait 1 server tick (0.016s) so if the swing ended naturally at 0.962s, Loop If Condition Is True checks if Swing 2 was buffered"
 		Wait(0.016, Ignore Condition);
