@@ -4829,7 +4829,7 @@ rule("CORE: (BOSS) TRACER - ULTIMATE USE")
 		Skip If(Is Waiting For Players, 4);
 		Skip If(Event Player.PlayerFX_1 == Null, 1);
 		Destroy Effect(Event Player.PlayerFX_1);
-		Create Effect(All Players(Team 1), Good Aura, Color(Orange), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(All Players(Team 1), Good Aura, Color(Orange), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.360, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Set Damage Dealt(Event Player, 200);
@@ -5225,7 +5225,7 @@ rule("CORE: (BOSS) SYM - SHIELD ABILITY")
 		Skip If(Is Waiting For Players, 4);
 		Skip If(Event Player.PlayerFX_1 == Null, 1);
 		Destroy Effect(Event Player.PlayerFX_1);
-		Create Effect(All Players(Team 1), Good Aura, Color(Aqua), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(All Players(Team 1), Good Aura, Color(Aqua), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.360, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Skip If(Event Player.PlayerFX_3 == Null, 1);
@@ -6387,7 +6387,7 @@ rule("CORE: (AFX) CROUCH EYE LEVEL")
 
 	actions
 	{
-		Event Player.Z[4] = 1;
+		Event Player.Z[4] = Vector(0, 1, 0);
 	}
 }
 
@@ -6407,7 +6407,7 @@ rule("CORE: (AFX) STANDING EYE LEVEL")
 
 	actions
 	{
-		Event Player.Z[4] = 1.360;
+		Event Player.Z[4] = Vector(0, 1.360, 0);
 	}
 }
 
@@ -8488,7 +8488,7 @@ rule("CORE: (TEAM) JUNK - STUN ON")
 		Chase Player Variable Over Time(Event Player, primary_charge, 0, 2.400, Destination and Duration);
 		Skip If(Is Waiting For Players, 4);
 		Destroy Effect(Event Player.PlayerFX_1);
-		Create Effect(Event Player, Good Aura, Color(Red), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Red), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.660, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 	}
@@ -8680,7 +8680,7 @@ rule("CORE: (TEAM) Ana - Heal Dart Warning")
 		Event Player.charge_hud[0] = Last Text ID;
 		Destroy Effect(Event Player.PlayerFX_1);
 		Wait(0.033, Ignore Condition);
-		Create Effect(Event Player, Good Aura, Color(Purple), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Purple), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.750, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Skip(2);
@@ -8870,15 +8870,13 @@ rule("CORE: (TEAM) BRIG - ABILITY USE")
 		Skip If(Is Waiting For Players, 3);
 		Destroy Effect(Global.mercyArmourFX);
 		Skip If(Is Communicating Any Emote(Players On Hero(Hero(Mercy), Team 2)), 3);
-		Create Effect(Players On Hero(Hero(Mercy), Team 2), Good Aura, Color(White), Players On Hero(Hero(Mercy), Team 2) + Vector(0,
-			Players On Hero(Hero(Mercy), Team 2).Z[4], 0) + Facing Direction Of(Players On Hero(Hero(Mercy), Team 2)), 1.660,
+		Create Effect(Players On Hero(Hero(Mercy), Team 2), Good Aura, Color(White), Players On Hero(Hero(Mercy), Team 2) + Players On Hero(Hero(Mercy), Team 2).Z[4] + Facing Direction Of(Players On Hero(Hero(Mercy), Team 2)), 1.660,
 			Visible To Position and Radius);
 		Global.mercyArmourFX = Last Created Entity;
 		Skip(4);
 		Wait Until(!Is Communicating Any Emote(Event Player), 99999);
 		Skip If(!Global.mercyArmourBool, 2);
-		Create Effect(Players On Hero(Hero(Mercy), Team 2), Good Aura, Color(White), Players On Hero(Hero(Mercy), Team 2) + Vector(0,
-			Players On Hero(Hero(Mercy), Team 2).Z[4], 0) + Facing Direction Of(Players On Hero(Hero(Mercy), Team 2)), 1.660,
+		Create Effect(Players On Hero(Hero(Mercy), Team 2), Good Aura, Color(White), Players On Hero(Hero(Mercy), Team 2) + Players On Hero(Hero(Mercy), Team 2).Z[4] + Facing Direction Of(Players On Hero(Hero(Mercy), Team 2)), 1.660,
 			Visible To Position and Radius);
 		Global.mercyArmourFX = Last Created Entity;
 	}
@@ -9429,7 +9427,7 @@ rule("CORE: (TEAM) ANA - grenade HUD")
 		Set Healing Dealt(Event Player, 620);
 		Wait(0.050, Ignore Condition);
 		Skip If(Is Waiting For Players, 4);
-		Create Effect(Event Player, Good Aura, Color(Yellow), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Yellow), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.750, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Create Effect(Event Player, Good Aura Sound, Color(Red), Event Player, 250, Visible To Position and Radius);
@@ -9479,8 +9477,7 @@ rule("CORE: (FX) EMOTE REMOVES FPS FX")
 		Skip If(!Global.mercyArmourBool, 4);
 		Wait Until(!Is Communicating Any Emote(Event Player), 99999);
 		Skip If(!Global.mercyArmourBool, 2);
-		Create Effect(Players On Hero(Hero(Mercy), Team 2), Good Aura, Color(White), Players On Hero(Hero(Mercy), Team 2) + Vector(0,
-			Players On Hero(Hero(Mercy), Team 2).Z[4], 0) + Facing Direction Of(Players On Hero(Hero(Mercy), Team 2)), 1.660,
+		Create Effect(Players On Hero(Hero(Mercy), Team 2), Good Aura, Color(White), Players On Hero(Hero(Mercy), Team 2) + Players On Hero(Hero(Mercy), Team 2).Z[4] + Facing Direction Of(Players On Hero(Hero(Mercy), Team 2)), 1.660,
 			Visible To Position and Radius);
 		Global.mercyArmourFX = Last Created Entity;
 	}
@@ -9537,7 +9534,7 @@ rule("CORE: (TEAM) MOIRA - heal orb HUD")
 		Destroy Effect(Event Player.PlayerFX_2);
 		Wait(0.050, Ignore Condition);
 		Skip If(Is Waiting For Players, 4);
-		Create Effect(Event Player, Good Aura, Color(Yellow), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Yellow), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.750, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Create Effect(Event Player, Good Aura Sound, Color(Red), Event Player, 250, Visible To Position and Radius);
@@ -9721,7 +9718,7 @@ rule("CORE: (TEAM) WIDOW - ULTIMATE USE")
 		Destroy Effect(Event Player.PlayerFX_3);
 		Wait(0.016, Ignore Condition);
 		Skip If(Is Waiting For Players, 2);
-		Create Effect(Event Player, Good Aura, Color(Blue), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Blue), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.666, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Wait(0.016, Ignore Condition);
@@ -10265,7 +10262,7 @@ rule("CORE: (TEAM) ECHO - ULTIMATE USE")
 		Destroy Effect(Event Player.PlayerFX_3);
 		Wait(0.016, Ignore Condition);
 		Skip If(Is Waiting For Players, 2);
-		Create Effect(Event Player, Good Aura, Color(Sky Blue), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Sky Blue), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.666, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Wait(0.016, Ignore Condition);
@@ -13838,7 +13835,7 @@ rule("CORE: (TEAM) REAP - ENERGY USE")
 		Destroy Effect(Event Player.PlayerFX_3);
 		Wait(0.016, Ignore Condition);
 		Skip If(Is Waiting For Players, 2);
-		Create Effect(Event Player, Good Aura, Color(Violet), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Violet), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.666, Visible To Position and Radius);
 		Event Player.PlayerFX_1 = Last Created Entity;
 		Wait(0.016, Ignore Condition);
@@ -15242,27 +15239,20 @@ rule("CORE: (BOSS) ECHO - P.C. HIT Y")
 		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Stop Chasing Player Variable(Event Player, C);
 		Stop Chasing Player Variable(Event Player, L);
-		Play Effect(All Players(All Teams), Sombra EMP Explosion Effect, Color(Team 1), Vector(X Component Of(Event Player.L),
-			Event Player.C, Z Component Of(Event Player.L)), 7);
-		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Vector(X Component Of(Event Player.L), Event Player.C,
-			Z Component Of(Event Player.L)), 100);
+		Event Player.L = Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(Event Player.L));
+		Play Effect(All Players(All Teams), Sombra EMP Explosion Effect, Color(Team 1), Event Player.L, 7);
+		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Event Player.L, 100);
 		Destroy Effect(Event Player.PlayerFX_1);
 		Destroy Effect(Event Player.PlayerFX_2);
 		Event Player.Ability_Bool = False;
 		Wait(0.016, Ignore Condition);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 3, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 6, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 9, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 3, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 6, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 9, Team 2, Surfaces), Event Player), Event Player, 6);
 		Wait(0.016, Ignore Condition);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 12, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 15, Team 2, Surfaces), Event Player), Event Player, 6);
-		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) + 1 * Count Of(Players Within Radius(Vector(X Component Of(
-			Event Player.L), Event Player.C, Z Component Of(Event Player.L)), 15, Team 2, Surfaces)));
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 12, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 15, Team 2, Surfaces), Event Player), Event Player, 6);
+		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) + 1 * Count Of(Players Within Radius(Event Player.L, 15, Team 2, Surfaces)));
 		Destroy HUD Text(Global.BOSS_AbilityKey);
 		Wait(0.016, Ignore Condition);
 		Create HUD Text(Event Player, Round To Integer(Event Player.primary_charge, Up), Custom String("cooldown"), Custom String(
@@ -15327,27 +15317,20 @@ rule("CORE: (BOSS) ECHO - P.C. HIT XZ")
 		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Stop Chasing Player Variable(Event Player, C);
 		Stop Chasing Player Variable(Event Player, L);
-		Play Effect(All Players(All Teams), Sombra EMP Explosion Effect, Color(Team 1), Vector(X Component Of(Event Player.L),
-			Event Player.C, Z Component Of(Event Player.L)), 7);
-		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Vector(X Component Of(Event Player.L), Event Player.C,
-			Z Component Of(Event Player.L)), 100);
+		Event Player.L = Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(Event Player.L));
+		Play Effect(All Players(All Teams), Sombra EMP Explosion Effect, Color(Team 1), Event Player.L, 7);
+		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Event Player.L, 100);
 		Destroy Effect(Event Player.PlayerFX_1);
 		Destroy Effect(Event Player.PlayerFX_2);
 		Event Player.Ability_Bool = False;
 		Wait(0.016, Ignore Condition);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 3, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 6, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 9, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 3, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 6, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 9, Team 2, Surfaces), Event Player), Event Player, 6);
 		Wait(0.016, Ignore Condition);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 12, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 15, Team 2, Surfaces), Event Player), Event Player, 6);
-		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) + 1 * Count Of(Players Within Radius(Vector(X Component Of(
-			Event Player.L), Event Player.C, Z Component Of(Event Player.L)), 15, Team 2, Surfaces)));
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 12, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 15, Team 2, Surfaces), Event Player), Event Player, 6);
+		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) + 1 * Count Of(Players Within Radius(Event Player.L, 15, Team 2, Surfaces)));
 		Destroy HUD Text(Global.BOSS_AbilityKey);
 		Wait(0.016, Ignore Condition);
 		Create HUD Text(Event Player, Round To Integer(Event Player.primary_charge, Up), Custom String("cooldown"), Custom String(
@@ -15410,27 +15393,20 @@ rule("CORE: (BOSS) ECHO - P.C. OUT OF RANGE")
 		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Stop Chasing Player Variable(Event Player, C);
 		Stop Chasing Player Variable(Event Player, L);
-		Play Effect(All Players(All Teams), Sombra EMP Explosion Effect, Color(Aqua), Vector(X Component Of(Event Player.L),
-			Event Player.C, Z Component Of(Event Player.L)), 7);
-		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Vector(X Component Of(Event Player.L), Event Player.C,
-			Z Component Of(Event Player.L)), 100);
+		Event Player.L = Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(Event Player.L));
+		Play Effect(All Players(All Teams), Sombra EMP Explosion Effect, Color(Aqua), Event Player.L, 7);
+		Play Effect(All Players(All Teams), Ring Explosion Sound, Color(White), Event Player.L, 100);
 		Destroy Effect(Event Player.PlayerFX_1);
 		Destroy Effect(Event Player.PlayerFX_2);
 		Event Player.Ability_Bool = False;
 		Wait(0.016, Ignore Condition);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 3, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 6, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 9, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 3, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 6, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 9, Team 2, Surfaces), Event Player), Event Player, 6);
 		Wait(0.016, Ignore Condition);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 12, Team 2, Surfaces), Event Player), Event Player, 6);
-		Damage(Remove From Array(Players Within Radius(Vector(X Component Of(Event Player.L), Event Player.C, Z Component Of(
-			Event Player.L)), 15, Team 2, Surfaces), Event Player), Event Player, 6);
-		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) + 1 * Count Of(Players Within Radius(Vector(X Component Of(
-			Event Player.L), Event Player.C, Z Component Of(Event Player.L)), 15, Team 2, Surfaces)));
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 12, Team 2, Surfaces), Event Player), Event Player, 6);
+		Damage(Remove From Array(Players Within Radius(Event Player.L, 15, Team 2, Surfaces), Event Player), Event Player, 6);
+		Set Ultimate Charge(Event Player, Ultimate Charge Percent(Event Player) + 1 * Count Of(Players Within Radius(Event Player.L, 15, Team 2, Surfaces)));
 		Destroy HUD Text(Global.BOSS_AbilityKey);
 		Wait(0.016, Ignore Condition);
 		Create HUD Text(Event Player, Round To Integer(Event Player.primary_charge, Up), Custom String("cooldown"), Custom String(
@@ -17763,7 +17739,7 @@ rule("CORE: (TEAM) LUCIO - MEGA AMP USE")
 		Destroy Effect(Event Player.PlayerFX_2);
 		Wait(0.050, Ignore Condition);
 		Skip If(Is Waiting For Players, 2);
-		Create Effect(Event Player, Good Aura, Color(Yellow), Event Player + Vector(0, Event Player.Z[4], 0) + Facing Direction Of(
+		Create Effect(Event Player, Good Aura, Color(Yellow), Event Player + Event Player.Z[4] + Facing Direction Of(
 			Event Player), 1.666, Visible To Position and Radius);
 		Event Player.PlayerFX_2 = Last Created Entity;
 		Wait(0.016, Ignore Condition);
